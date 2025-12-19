@@ -1,0 +1,8 @@
+{
+  "name": "TESL Grader",
+  "description": "An intelligent grading assistant that evaluates student assignments based on custom rubrics using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

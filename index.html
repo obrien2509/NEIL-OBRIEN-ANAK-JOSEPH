@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RubricAI Grader</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f5f5f5; /* Neutral-100 */
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', serif;
+      }
+      @media print {
+        @page {
+          margin: 1.5cm;
+        }
+        nav, button, .no-print {
+          display: none !important;
+        }
+        .screen-only {
+          display: none !important;
+        }
+        .print-only {
+          display: block !important;
+        }
+        body, #root {
+          background-color: white;
+          margin: 0;
+          padding: 0;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .shadow-sm, .shadow-lg, .shadow-md {
+          box-shadow: none !important;
+          border: none !important;
+        }
+        .print-border {
+          border: 1px solid #e5e5e5;
+        }
+        .print-break-inside-avoid {
+          break-inside: avoid;
+        }
+        textarea, input {
+          display: none; /* Hide form elements in print, rely on print-only divs */
+        }
+      }
+      .print-only {
+        display: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "mammoth": "https://esm.sh/mammoth@1.8.0",
+    "docx": "https://esm.sh/docx@8.5.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
